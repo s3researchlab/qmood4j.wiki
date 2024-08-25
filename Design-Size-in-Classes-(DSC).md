@@ -42,9 +42,10 @@ public class ClassB {
 
 ### Project C
 
+```java
+
 import java.util.ArrayList;
 
-```java
 public class ClassA extends List<String> {
   // Fields and Methods ignored
 }

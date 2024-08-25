@@ -38,4 +38,4 @@ public class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0`. This project only has two classes.
+`qmood.design.design_size = 2.0`. This project has two classes.

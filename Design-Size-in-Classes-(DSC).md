@@ -22,6 +22,8 @@ Number
 public class ClassA {
 
 }
+
+// qmood.design.design_size = 1.0
 ```
 
 Results:

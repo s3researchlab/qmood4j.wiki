@@ -1,6 +1,6 @@
 ## Definition
 
-<strong><ins>Design Property</ins></strong>
+### Design Property
 
 Design Size
 

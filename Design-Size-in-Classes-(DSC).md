@@ -1,6 +1,6 @@
 ## Definition
 
-### Design Property:
+### Design Property
 
 Design Size
 

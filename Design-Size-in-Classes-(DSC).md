@@ -24,6 +24,12 @@ public class ClassA {
 }
 ```
 
+Results:
+
+```properties
+qmood.design.design_size = 1.0
+```
+
 ### Project A
 
 ```java
@@ -34,4 +40,10 @@ public class ClassA {
 public class ClassB {
 
 }
+```
+
+Results:
+
+```properties
+qmood.design.design_size = 2.0
 ```

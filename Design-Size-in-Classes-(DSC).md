@@ -48,7 +48,7 @@ public class ClassC extends ClassB {
 }
 ```
 
-```
+```properties
 qmood.design.design_size = 3.0
 ```
 
@@ -73,7 +73,7 @@ public interface InterfaceA {
 }
 ```
 
-```
+```properties
 qmood.design.design_size = 2.0
 ```
 

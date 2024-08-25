@@ -20,9 +20,11 @@ It is the total number of user-defined classes (not interfaces) in the design, e
 public class ClassA {
   // Fields and Methods ignored
 }
+
+// qmood.design.design_size = 1.0
 ```
 
-`qmood.design.design_size = 1.0` This project only has one class.
+This project only has one class.
 
 ### Design B
 
@@ -38,9 +40,11 @@ public abstract class ClassB {
 public class ClassC extends ClassB {
   // Fields and Methods ignored
 }
+
+// qmood.design.design_size = 3.0
 ```
 
-`qmood.design.design_size = 3.0` This project has three classes. It also counts _abstract_ or/and _final_ ones.
+This project has three classes. It also counts _abstract_ or/and _final_ ones.
 
 ### Design C
 
@@ -59,6 +63,8 @@ public class ClassB {
 public interface InterfaceA {
   // Methods ignored
 }
+
+// qmood.design.design_size = 2.0
 ```
 
-`qmood.design.design_size = 2.0` The metric only counts the class itself, not classes from _extends_ nor _implements_. In addition to this, this metric does not count interfaces in the project. 
+The metric only counts the class itself, not classes from _extends_ nor _implements_. In addition to this, this metric does not count interfaces in the project. 

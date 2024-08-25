@@ -4,9 +4,13 @@
 
 Design Size
 
-### Description
+### Design Property Definition
 
-A measure of the number of classes used in a design
+A measure of the number of classes used in a design.
+
+### Design Metrics Description
+
+This metric is a count of the total number of classes in the design.
 
 ### Interpreted As
 

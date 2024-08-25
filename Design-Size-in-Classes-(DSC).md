@@ -71,4 +71,4 @@ public interface InterfaceA {
 // qmood.design.design_size = 2.0
 ```
 
-The metric only counts the class itself, not classes from _extends_ nor _implements_. In addition to this, this metric does not count interfaces in a design. 
+This metric does not count interfaces in a design. 

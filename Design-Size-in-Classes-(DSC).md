@@ -22,7 +22,7 @@ public class ClassA {
 }
 ```
 
-`qmood.design.design_size = 1.0`. This project only has one class.
+`qmood.design.design_size = 1.0` This project only has one class.
 
 ### Project B
 
@@ -36,7 +36,7 @@ public abstract final class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0`. This project has two classes. It also considers _abstract_ or/and _final_ ones.
+`qmood.design.design_size = 2.0` This project has two classes. It also considers _abstract_ or/and _final_ ones.
 
 ### Project C
 
@@ -53,4 +53,4 @@ public class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0` The metric only counts the class itself, not the _extends_ nor _implements_. 
+`qmood.design.design_size = 2.0` The metric only counts the class itself, not classes from _extends_ nor _implements_. 

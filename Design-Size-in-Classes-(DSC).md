@@ -27,16 +27,20 @@ public class ClassA {
 ### Project B
 
 ```java
-public class ClassA {
+public final class ClassA {
   // Fields and Methods ignored
 }
 
-public abstract final class ClassB {
+public abstract class ClassB {
+  // Fields and Methods ignored
+}
+
+public class ClassC extends ClassB {
   // Fields and Methods ignored
 }
 ```
 
-`qmood.design.design_size = 2.0` This project has two classes. It also counts _abstract_ or/and _final_ ones.
+`qmood.design.design_size = 2.0` This project has three classes. It also counts _abstract_ or/and _final_ ones.
 
 ### Project C
 

@@ -48,7 +48,7 @@ public class ClassC extends ClassB {
 
 import java.util.ArrayList;
 
-public class ClassA extends List<String> {
+public class ClassA extends ArrayList<String> {
   // Fields and Methods ignored
 }
 

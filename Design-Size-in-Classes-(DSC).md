@@ -39,3 +39,19 @@ public class ClassB {
 ```
 
 `qmood.design.design_size = 2.0`. This project has two classes.
+
+### Project C
+
+import java.util.ArrayList;
+
+```java
+public class ClassA extends List<String> {
+  // Fields and Methods ignored
+}
+
+public class ClassB {
+  // Fields and Methods ignored
+}
+```
+
+`qmood.design.design_size = 2.0`. The List class is not considered in this project because: i) it is not a design class and it is not an user-defined class.

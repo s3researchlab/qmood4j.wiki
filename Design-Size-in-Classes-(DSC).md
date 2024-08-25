@@ -14,7 +14,7 @@ It is the total number of user-defined classes (not interfaces) in the design, e
 
 ## Case Studies
 
-### Project A
+### Design A
 
 ```java
 public class ClassA {
@@ -24,7 +24,7 @@ public class ClassA {
 
 `qmood.design.design_size = 1.0` This project only has one class.
 
-### Project B
+### Design B
 
 ```java
 public final class ClassA {
@@ -42,7 +42,7 @@ public class ClassC extends ClassB {
 
 `qmood.design.design_size = 3.0` This project has three classes. It also counts _abstract_ or/and _final_ ones.
 
-### Project C
+### Design C
 
 ```java
 

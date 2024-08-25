@@ -48,7 +48,7 @@ public class ClassC extends ClassB {
 // qmood.design.design_size = 3.0
 ```
 
-This design has three classes. It also counts _abstract_ or/and _final_ ones.
+This design has three classes. It also counts `abstract` and `final` ones.
 
 ### Design C
 

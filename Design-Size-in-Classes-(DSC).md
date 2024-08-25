@@ -14,7 +14,7 @@ This metric is a count of the total number of classes in the design.
 
 ### Interpreted As
 
-It is the total number of user-defined classes (not interfaces) in the design, excluding both imported libraries and standard Java classes
+It is the total number of user-defined classes (not interfaces) in the design.
 
 ## Case Studies
 

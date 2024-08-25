@@ -13,3 +13,24 @@ It is the total number of user-defined classes (not interfaces) in the design, e
 <strong><ins> Calculated As</ins></strong>
 
 Number
+
+## Case Studies
+
+### Project A
+
+```java
+public class ClassA {
+}
+```
+
+### Project A
+
+```java
+public class ClassA {
+
+}
+
+public class ClassB {
+
+}
+```

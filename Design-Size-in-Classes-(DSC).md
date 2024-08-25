@@ -40,7 +40,7 @@ public class ClassC extends ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0` This project has three classes. It also counts _abstract_ or/and _final_ ones.
+`qmood.design.design_size = 3.0` This project has three classes. It also counts _abstract_ or/and _final_ ones.
 
 ### Project C
 

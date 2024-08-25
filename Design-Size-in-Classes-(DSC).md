@@ -36,7 +36,7 @@ public abstract final class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0` This project has two classes. It also considers _abstract_ or/and _final_ ones.
+`qmood.design.design_size = 2.0` This project has two classes. It also counts _abstract_ or/and _final_ ones.
 
 ### Project C
 

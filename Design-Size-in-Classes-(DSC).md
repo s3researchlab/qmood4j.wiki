@@ -23,14 +23,11 @@ public class ClassA {
 
 }
 
+// Results:
 // qmood.design.design_size = 1.0
 ```
 
-Results:
-
-```properties
-qmood.design.design_size = 1.0
-```
+Explanation: This project only has one class, then `design_size=1.0`.
 
 ### Project B
 
@@ -42,10 +39,9 @@ public class ClassA {
 public class ClassB {
 
 }
+
+// Results:
+// qmood.design.design_size = 1.0
 ```
 
-Results:
-
-```properties
-qmood.design.design_size = 2.0
-```
+Explanation: This project only has two classes, then `design_size=2.0`.

@@ -55,4 +55,6 @@ public class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0`. The List class is not considered in this project because: i) it is not a design class and it is not an user-defined class.
+`qmood.design.design_size = 2.0`. 
+
+The List class is not considered in this project because: i) it is not a class part of the project and it is a standard Java library.

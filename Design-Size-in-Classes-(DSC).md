@@ -1,6 +1,6 @@
 ## Definition
 
-Design Property: Design Size
+**Design Property:** Design Size
 
 **Description:** A measure of the number of classes used in a design
 

@@ -24,7 +24,7 @@ public class ClassA {
 // qmood.design.design_size = 1.0
 ```
 
-This project only has one class.
+This design only has one class.
 
 ### Design B
 
@@ -44,7 +44,7 @@ public class ClassC extends ClassB {
 // qmood.design.design_size = 3.0
 ```
 
-This project has three classes. It also counts _abstract_ or/and _final_ ones.
+This design has three classes. It also counts _abstract_ or/and _final_ ones.
 
 ### Design C
 
@@ -67,4 +67,4 @@ public interface InterfaceA {
 // qmood.design.design_size = 2.0
 ```
 
-The metric only counts the class itself, not classes from _extends_ nor _implements_. In addition to this, this metric does not count interfaces in the project. 
+The metric only counts the class itself, not classes from _extends_ nor _implements_. In addition to this, this metric does not count interfaces in a design. 

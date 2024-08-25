@@ -31,12 +31,12 @@ public class ClassA {
   // Fields and Methods ignored
 }
 
-public class ClassB {
+public abstract final class ClassB {
   // Fields and Methods ignored
 }
 ```
 
-`qmood.design.design_size = 2.0`. This project has two classes.
+`qmood.design.design_size = 2.0`. This project has two classes. It also considers _abstract_ or/and _final_ ones.
 
 ### Project C
 
@@ -53,4 +53,4 @@ public class ClassB {
 }
 ```
 
-`qmood.design.design_size = 2.0` The _List_ class is not considered in this project because we only count the class itself, not the extends nor implements. 
+`qmood.design.design_size = 2.0` The metric only counts the class itself, not the _extends_ nor _implements_. 

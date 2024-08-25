@@ -22,12 +22,9 @@ Number
 public class ClassA {
   // Fields and Methods ignored
 }
-
-// Results:
-// qmood.design.design_size = 1.0
 ```
 
-Explanation: This project only has one class, then `design_size=1.0`.
+`qmood.design.design_size = 1.0`. This project only has one class.
 
 ### Project B
 
@@ -41,4 +38,4 @@ public class ClassB {
 }
 ```
 
-`qmood.design.design_size = 1.0`. This project only has one class.
+`qmood.design.design_size = 2.0`. This project only has two classes.

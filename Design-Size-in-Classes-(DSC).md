@@ -20,7 +20,7 @@ Number
 
 ```java
 public class ClassA {
-
+  // Fields and Methods ignored
 }
 
 // Results:
@@ -33,11 +33,11 @@ Explanation: This project only has one class, then `design_size=1.0`.
 
 ```java
 public class ClassA {
-
+  // Fields and Methods ignored
 }
 
 public class ClassB {
-
+  // Fields and Methods ignored
 }
 
 // Results:

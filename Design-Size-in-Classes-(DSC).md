@@ -2,14 +2,14 @@
 
 Design Size
 
-**Description**
+<strong><ins> Description <ins></strong>
 
 A measure of the number of classes used in a design
 
-**Interpreted As**
+<strong><ins>Interpreted As<ins></strong>
 
 It is the total number of user-defined classes (not interfaces) in the design, excluding both imported libraries and standard Java classes
 
-**Calculated As**
+<strong><ins> Calculated As<ins></strong>
 
 Number

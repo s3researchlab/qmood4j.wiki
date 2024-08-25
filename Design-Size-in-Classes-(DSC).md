@@ -39,9 +39,6 @@ public class ClassA {
 public class ClassB {
   // Fields and Methods ignored
 }
-
-// Results:
-// qmood.design.design_size = 1.0
 ```
 
 `qmood.design.design_size = 1.0`. This project only has one class.

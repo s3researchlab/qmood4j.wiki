@@ -30,7 +30,7 @@ Results:
 qmood.design.design_size = 1.0
 ```
 
-### Project A
+### Project B
 
 ```java
 public class ClassA {

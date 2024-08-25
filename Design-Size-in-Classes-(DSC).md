@@ -20,6 +20,7 @@ Number
 
 ```java
 public class ClassA {
+
 }
 ```
 

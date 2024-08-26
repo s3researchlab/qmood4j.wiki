@@ -22,7 +22,7 @@ It is the total number of user-defined classes (not interfaces) in the design, i
 
 ```java
 public class ClassA {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 ```
 
@@ -36,15 +36,15 @@ This design only has one class.
 
 ```java
 public final class ClassA {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 
 public abstract class ClassB {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 
 public class ClassC extends ClassB {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 ```
 
@@ -61,15 +61,15 @@ This design has three classes. It also counts `abstract` and `final` ones.
 import java.util.ArrayList;
 
 public class ClassA extends ArrayList<String> {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 
 public class ClassB {
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 
 public interface InterfaceA {
-  // Methods ignored
+    // Methods ignored
 }
 ```
 
@@ -85,19 +85,20 @@ This metric does not count interfaces in a design.
 
 public class ClassA {
 
-  public static class ClassAA {
-    // Fields and Methods ignored
-  }
+    public static class ClassAA {
+        // Fields and Methods ignored
+    }
 
-  // Fields and Methods ignored
+    // Fields and Methods ignored
 }
 
 public class ClassB {
   
-  public class ClassBB {
+    public class ClassBB {
+        // Fields and Methods ignored
+    }
+
     // Fields and Methods ignored
-  }
-  // Fields and Methods ignored
 }
 ```
 

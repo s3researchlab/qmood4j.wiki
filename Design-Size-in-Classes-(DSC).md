@@ -14,7 +14,7 @@ This metric is a count of the total number of classes in the design.
 
 ### Interpreted As
 
-It is the total number of user-defined classes (not interfaces) in the design, including `abstract` and `final` ones. 
+It is the total number of user-defined classes (not interfaces) in the design, including `abstract`, `static`, and `final` ones. 
 
 ## Case Studies
 

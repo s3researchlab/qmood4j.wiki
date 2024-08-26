@@ -78,3 +78,31 @@ qmood.design.design_size = 2.0
 ```
 
 This metric does not count interfaces in a design.
+
+### Design D
+
+```java
+
+public class ClassA {
+
+  public static class ClassAA {
+    // Fields and Methods ignored
+  }
+
+  // Fields and Methods ignored
+}
+
+public class ClassB {
+  
+  public class ClassBB {
+    // Fields and Methods ignored
+  }
+  // Fields and Methods ignored
+}
+```
+
+```properties
+qmood.design.design_size = 4.0
+```
+
+This will also count the inner classes, even static ones.

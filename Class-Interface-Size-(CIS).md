@@ -27,8 +27,25 @@ public class ClassA {
 ```
 
 ```properties
-qmood.design.design_size = 1.0
+qmood.design.messaging = 0.0
 ```
 
-This design only has one class.
+This design only no methods.
+
+### Design B
+
+```java
+public class ClassA {
+    
+    public void methodA(){
+        // body ignored
+    }
+}
+```
+
+```properties
+qmood.design.messaging = 1.0
+```
+
+This design only no methods.
 

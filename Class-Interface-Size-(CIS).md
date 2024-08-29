@@ -14,7 +14,7 @@ This metric is a count of the number of public methods in a class.
 
 ### Interpreted As
 
-It is a count of the number of public methods in a class (not interfaces), including `abstract`, `final`, and `static`.
+It is a count of the number of public methods on each class in the design (not interfaces), including `abstract`, `final`, and `static`, and then divided by the total of classes in the design.
 
 ## Case Studies
 

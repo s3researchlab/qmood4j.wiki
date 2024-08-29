@@ -85,5 +85,5 @@ public abstract class ClassB {
 qmood.design.messaging = 3.0
 ```
 
-This design only has a public method
+This design have two classes and three public methods. Then the metric would be 3/2 = 1.5.
 

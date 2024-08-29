@@ -40,11 +40,16 @@ public class ClassA {
     public void methodA(){
         // body ignored
     }
+    
+    public void methodB(){
+        // body ignored
+    }
+
 }
 ```
 
 ```properties
-qmood.design.messaging = 1.0
+qmood.design.messaging = 2.0
 ```
 
 This design only no methods.

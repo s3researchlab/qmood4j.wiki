@@ -53,7 +53,7 @@ public class ClassA {
 ```
 
 ```properties
-qmood.design.messaging = 2.0
+qmood.design.messaging = 1.0
 ```
 
 This design only no methods.

@@ -71,7 +71,7 @@ public class ClassA implements InterfaceA{
         // body ignored
     }
 }
-public abstract class ClassA {
+public abstract class ClassB {
     
     public void methodA(){
         // body ignored

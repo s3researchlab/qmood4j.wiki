@@ -30,7 +30,7 @@ public class ClassA {
 qmood.design.messaging = 0.0
 ```
 
-This design only no methods.
+This design has no methods.
 
 ### Design B
 

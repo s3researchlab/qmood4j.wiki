@@ -56,5 +56,5 @@ public class ClassA {
 qmood.design.messaging = 1.0
 ```
 
-This design only no methods.
+This design only has a public method
 

@@ -58,3 +58,32 @@ qmood.design.messaging = 1.0
 
 This design only has a public method
 
+### Design C
+
+```java
+public interface InterfaceA {
+    
+    public void methodA();
+}
+public class ClassA implements InterfaceA{
+    
+    public void methodA(){
+        // body ignored
+    }
+}
+public abstract class ClassA {
+    
+    public void methodA(){
+        // body ignored
+    }
+
+    public abstract void methodB();
+}
+```
+
+```properties
+qmood.design.messaging = 3.0
+```
+
+This design only has a public method
+

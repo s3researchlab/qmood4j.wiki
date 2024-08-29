@@ -41,7 +41,11 @@ public class ClassA {
         // body ignored
     }
     
-    public void methodB(){
+    protected void methodB(){
+        // body ignored
+    }
+
+    private void methodB(){
         // body ignored
     }
 

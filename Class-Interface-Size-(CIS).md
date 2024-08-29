@@ -14,7 +14,7 @@ This metric is a count of the number of public methods in a class.
 
 ### Interpreted As
 
-It is a count of the number of public methods in a class, including abstract and static
+It is a count of the number of public methods in a class, including `abstract` and `static`
 
 ## Case Studies
 

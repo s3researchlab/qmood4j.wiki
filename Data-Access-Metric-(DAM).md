@@ -70,7 +70,7 @@ public class ClassA {
     private int a;
 }
 
-public class ClassA {
+public class ClassB {
     
     public int a;
 

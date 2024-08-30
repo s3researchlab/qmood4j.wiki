@@ -82,5 +82,5 @@ public class ClassB {
 qmood.design.encapsulation = 0.875
 ```
 
-The metric for the first class is 1.0/1.0 = 1.0. The metric for the second class is 1.0 / 2.0 = 0.5. The ratio for all classes is (1.0+0.5) / 2 (total of classes) = 0.875.
+The metric for the first class is 1.0/1.0 = 1.0. The metric for the second class is 1.0 / 2.0 = 0.5. The ratio for all classes is (1.0+0.5) / 2 (total of classes) = 0.75.
 

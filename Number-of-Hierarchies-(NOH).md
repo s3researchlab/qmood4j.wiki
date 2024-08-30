@@ -14,7 +14,7 @@ This metric is a count of the number of class hierarchies in the design.
 
 ### Interpreted As
 
-
+It is a count of the number of non-inherited classes that have children in the design
 
 ## Case Studies
 

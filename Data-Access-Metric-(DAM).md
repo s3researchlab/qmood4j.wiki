@@ -30,7 +30,7 @@ public class ClassA {
 qmood.design.encapsulation = 0.0
 ```
 
-This design has no methods.
+This design has no fields then use the default value.
 
 ### Design B
 
@@ -45,7 +45,7 @@ public class ClassA {
 qmood.design.encapsulation = 0.0
 ```
 
-This design only has a public method
+This design only has a public field. Then, 0.0 (non-public fields) / 1.0 (total fields) = 0.0;
 
 ### Design C
 
@@ -59,6 +59,8 @@ public class ClassA {
 ```properties
 qmood.design.encapsulation = 1.0
 ```
+
+This design only has a private field. Then, 1.0 (non-public fields) / 1.0 (total fields) = 1.0;
 
 ### Design D
 
@@ -80,5 +82,5 @@ public class ClassA {
 qmood.design.encapsulation = 0.875
 ```
 
-This design have two classes and three public methods. Then the metric would be 2/2 = 1.0.
+The metric for the first class is 1.0/1.0 = 1.0. The metric for the second class is 1.0 / 2.0 = 0.5. The ratio for all classes is (1.0+0.5) / 2 (total of classes) = 0.875.
 

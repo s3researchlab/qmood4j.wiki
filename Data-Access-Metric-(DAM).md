@@ -14,8 +14,6 @@ This metric is the ratio of the number of private (protected) attributes to the 
 
 ### Interpreted As
 
-It counts the average across all user-defined classes with at least one attribute, of the ratio of non-public to total attributes in a class
-
 It is a ratio of the number of non-public attributes divided by the total number of attributes on each class in the design (not interfaces), including `final` and `static`, and then divided by the total of classes in the design. If the class has zero attributes, then this metric is 0 for it. 
 
 ## Case Studies

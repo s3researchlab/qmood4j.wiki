@@ -14,7 +14,7 @@ This metric is a count of the number of public methods in a class.
 
 ### Interpreted As
 
-It is a count of the number of public methods on each class in the design (not interfaces), including `abstract`, `final`, and `static`, and then divided by the total of classes in the design.
+It is a count of the number of public methods on each class in the design (not interfaces), including `final` and `static`, and then divided by the total of classes in the design. `abstract` method is not counted because its implementation is not in the abstract class itself, but in the sub-class. So, in summary, an abstract class does not provide as a service an abstract method. 
 
 ## Case Studies
 
@@ -85,5 +85,5 @@ public abstract class ClassB {
 qmood.design.messaging = 1.5
 ```
 
-This design have two classes and three public methods. Then the metric would be 3/2 = 1.5.
+This design have two classes and three public methods. Then the metric would be 2/2 = 1.0.
 

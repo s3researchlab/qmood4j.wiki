@@ -82,7 +82,7 @@ public abstract class ClassB {
 ```
 
 ```properties
-qmood.design.messaging = 1.5
+qmood.design.messaging = 1.0
 ```
 
 This design have two classes and three public methods. Then the metric would be 2/2 = 1.0.

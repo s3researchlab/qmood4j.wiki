@@ -27,7 +27,7 @@ public class ClassA {
 ```
 
 ```properties
-qmood.design.messaging = 0.0
+qmood.design.encapsulation = 0.0
 ```
 
 This design has no methods.
@@ -37,23 +37,12 @@ This design has no methods.
 ```java
 public class ClassA {
     
-    public void methodA(){
-        // body ignored
-    }
-    
-    protected void methodB(){
-        // body ignored
-    }
-
-    private void methodB(){
-        // body ignored
-    }
-
+    public int a;
 }
 ```
 
 ```properties
-qmood.design.messaging = 1.0
+qmood.design.encapsulation = 0.0
 ```
 
 This design only has a public method
@@ -61,28 +50,34 @@ This design only has a public method
 ### Design C
 
 ```java
-public interface InterfaceA {
+public class ClassA {
     
-    public void methodA();
-}
-public class ClassA implements InterfaceA{
-    
-    public void methodA(){
-        // body ignored
-    }
-}
-public abstract class ClassB {
-    
-    public void methodA(){
-        // body ignored
-    }
-
-    public abstract void methodB();
+    private int a;
 }
 ```
 
 ```properties
-qmood.design.messaging = 1.0
+qmood.design.encapsulation = 1.0
+```
+
+### Design D
+
+```java
+public class ClassA {
+    
+    private int a;
+}
+
+public class ClassA {
+    
+    public int a;
+
+    protected int b; 
+}
+```
+
+```properties
+qmood.design.encapsulation = 0.875
 ```
 
 This design have two classes and three public methods. Then the metric would be 2/2 = 1.0.

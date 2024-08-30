@@ -14,7 +14,7 @@ This metric is a count of the number of public methods in a class.
 
 ### Interpreted As
 
-It is a count of the number of public methods on each class in the design (not interfaces), including `final` and `static`, and then divided by the total of classes in the design. `abstract` method is not counted because its implementation is not in the abstract class itself, but in the sub-class. So, in summary, an abstract class does not provide as a service an abstract method. 
+It is a count of the number of public methods on each class in the design (not interfaces), including `final` and `static`, and then divided by the total of classes in the design. `abstract` method is not counted because its implementation is not in the abstract class itself, but in the sub-class. So, in summary, an abstract method is not a service provided, only its implementation.
 
 ## Case Studies
 
